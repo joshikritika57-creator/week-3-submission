@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Innova | Interactive Experience</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header"><nav class="nav container">
+<a class="brand" href="#home"><span class="brand-mark">✦</span> Innova</a>
+<button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+<ul class="nav-links" id="navLinks"><li><a class="active" href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#work">Portfolio</a></li><li><a href="#contact">Contact</a></li></ul>
+<button class="btn btn-small" id="topContact">Get Started</button>
+</nav></header>
+<main>
+<section id="home" class="hero"><div class="container hero-grid"><div class="hero-copy">
+<span class="eyebrow">DIGITAL INNOVATION STUDIO</span><h1>We Build <span>Digital</span> Experiences</h1>
+<p>Innova creates modern, responsive and user-friendly digital experiences that help ideas grow online.</p>
+<div class="actions"><button class="btn" id="servicesBtn">Explore Services →</button><button class="btn btn-outline" id="portfolioBtn">View Portfolio</button></div>
+<div class="trust"><div><strong>250+</strong><small>Projects</small></div><div><strong>150+</strong><small>Clients</small></div><div><strong>5★</strong><small>Rating</small></div></div>
+</div><div class="hero-art"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="monitor"><div class="screen-top"><i></i><i></i><i></i></div><div class="screen-body"><div class="screen-banner"></div><div class="screen-lines"><b></b><b></b><b></b></div><div class="screen-cards"><i></i><i></i><i></i></div></div></div><div class="phone"><div class="phone-screen"><div></div><b></b><b></b><b></b></div></div><div class="plant">🌿</div></div></div></section>
+
+<section id="services" class="section"><div class="container"><div class="section-head"><span class="eyebrow">WHAT WE DO</span><h2>Our Services</h2><p>Interactive cards demonstrate JavaScript-driven UI behavior.</p></div>
+<div class="service-grid">
+<article class="service-card" data-service="Web Design"><div class="icon">▣</div><h3>Web Design</h3><p>Beautiful, modern and responsive designs for better user experiences.</p><button class="text-btn service-btn">Learn more →</button></article>
+<article class="service-card" data-service="Web Development"><div class="icon">&lt;/&gt;</div><h3>Web Development</h3><p>Clean, efficient and scalable code to bring ideas to life.</p><button class="text-btn service-btn">Learn more →</button></article>
+<article class="service-card" data-service="SEO Optimization"><div class="icon">↗</div><h3>SEO Optimization</h3><p>Improve visibility and create a stronger search presence.</p><button class="text-btn service-btn">Learn more →</button></article>
+<article class="service-card" data-service="Digital Marketing"><div class="icon">◉</div><h3>Digital Marketing</h3><p>Reach your audience with focused digital strategies.</p><button class="text-btn service-btn">Learn more →</button></article>
+</div></div></section>
+
+<section class="stats"><div class="container stats-grid"><div><span class="stat-icon">♟</span><div><strong>150+</strong><small>Happy Clients</small></div></div><div><span class="stat-icon">✓</span><div><strong>250+</strong><small>Projects Completed</small></div></div><div><span class="stat-icon">★</span><div><strong>5+</strong><small>Years Experience</small></div></div><div><span class="stat-icon">☺</span><div><strong>100%</strong><small>Client Satisfaction</small></div></div></div></section>
+
+<section id="about" class="section about"><div class="container about-grid"><div><span class="eyebrow">WHY INNOVA?</span><h2>Built for people,<br><span>designed for impact.</span></h2></div><div><p>We combine thoughtful design, modern technology and responsive development to create digital products that work beautifully on every screen.</p><div class="checks"><span>✓ Mobile-first approach</span><span>✓ Accessible structure</span><span>✓ Performance-focused CSS</span><span>✓ Scalable components</span></div></div></div></section>
+
+<section id="work" class="section"><div class="container"><div class="section-head"><span class="eyebrow">OUR WORK</span><h2>Made to stand out.</h2><p>Use the buttons to filter projects dynamically.</p></div>
+<div class="filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="web">Web</button><button class="filter" data-filter="app">App</button><button class="filter" data-filter="brand">Brand</button></div>
+<div class="work-grid">
+<article class="project project-a" data-category="web"><div class="project-window"><span></span><span></span><span></span><b>Creative Dashboard</b><i></i><i></i></div><h3>Analytics Dashboard</h3><p>Web Application</p></article>
+<article class="project project-b" data-category="brand"><div class="project-window"><span></span><span></span><span></span><b>Brand Studio</b><i></i><i></i></div><h3>Brand Landing Page</h3><p>Marketing Website</p></article>
+<article class="project project-c" data-category="app"><div class="project-window"><span></span><span></span><span></span><b>Product Hub</b><i></i><i></i></div><h3>Product Experience</h3><p>Responsive Interface</p></article>
+</div></div></section>
+
+<section id="contact" class="cta-section"><div class="container cta-box"><div><span class="eyebrow">LET'S WORK TOGETHER</span><h2>Have an idea? Let's make it real.</h2></div><button class="btn" id="openModal">Start a Project →</button></div></section>
+</main>
+
+<div class="modal" id="contactModal" aria-hidden="true"><div class="modal-card"><button class="modal-close" id="closeModal">×</button><span class="eyebrow">START A PROJECT</span><h2>Tell us about your idea</h2><form id="contactForm"><label>Name<input id="name" type="text" placeholder="Your name"></label><label>Email<input id="email" type="email" placeholder="you@example.com"></label><label>Message<textarea id="message" rows="4" placeholder="Tell us what you want to build"></textarea></label><button class="btn" type="submit">Send Message</button><p id="formStatus" class="form-status"></p></form></div></div>
+<div class="toast" id="toast" role="status"></div>
+<footer class="footer"><div class="container footer-grid"><div><a class="brand" href="#home"><span class="brand-mark">✦</span> Innova</a><p>Creative digital experiences built for a responsive world.</p></div><div><h4>Quick Links</h4><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Portfolio</a></div><div><h4>Services</h4><a href="#services">Web Design</a><a href="#services">Development</a><a href="#services">SEO</a></div><div><h4>Contact</h4><p>New Delhi, India<br>hello@innova.example</p></div></div><div class="copyright container">© 2026 Innova. All rights reserved.<span>Week 3 JavaScript Internship Project</span></div></footer>
+<script src="script.js"></script>
+</body></html>
